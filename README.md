@@ -8,9 +8,9 @@ The idea is simple: **make your coding journey visible.**
 
 ## Demo
 
-Watch the RankDevs walkthrough:
+[![RankDevs Demo](https://img.youtube.com/vi/4X9HC_VI7Pg/maxresdefault.jpg)](https://www.youtube.com/watch?v=4X9HC_VI7Pg)
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/4X9HC_VI7Pg" title="RankDevs demo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+*Click the thumbnail to watch the demo on YouTube.*
 
 ## Recognition
 
